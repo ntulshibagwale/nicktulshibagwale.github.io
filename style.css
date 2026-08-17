@@ -8,7 +8,7 @@ body {
   color: #111;
   font-family: Arial, Helvetica, sans-serif;
   font-size: 16px;
-  line-height: 1.45;
+  line-height: 1.5;
 }
 
 main {
@@ -16,44 +16,57 @@ main {
   margin: 0 auto;
 }
 
+.nav {
+  margin-bottom: 32px;
+  padding-bottom: 10px;
+  border-bottom: 1px solid #ccc;
+}
+
+.nav a {
+  margin-right: 20px;
+  text-decoration: none;
+  font-weight: 600;
+}
+
+.nav a.active {
+  text-decoration: underline;
+}
+
 .profile {
   display: flex;
   align-items: flex-start;
   gap: 28px;
-  margin-bottom: 24px;
+  margin-bottom: 28px;
 }
 
 .profile-photo {
   width: 180px;
   height: 220px;
   object-fit: cover;
-  border: 0;
 }
 
 h1 {
   margin: 0 0 10px;
   font-family: Georgia, "Times New Roman", serif;
   font-size: 34px;
-  font-weight: 700;
 }
 
 h2 {
-  margin: 26px 0 8px;
+  margin: 0 0 6px;
   font-family: Georgia, "Times New Roman", serif;
-  font-size: 24px;
-  font-weight: 700;
+  font-size: 22px;
 }
 
 p {
   margin: 8px 0;
 }
 
-ul {
-  margin-top: 6px;
+.bio {
+  max-width: 900px;
 }
 
-li {
-  margin: 4px 0;
+.project {
+  margin: 0 0 28px;
 }
 
 a {
