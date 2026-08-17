@@ -1,0 +1,10 @@
+PROFILE PHOTO PLACEHOLDER
+
+Add a headshot to this folder and rename it:
+
+profile.jpg
+
+Recommended:
+- Portrait orientation
+- At least 500 px wide
+- JPG format
