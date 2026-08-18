@@ -1,0 +1,140 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <meta
+    name="description"
+    content="Machine learning for acoustic source classification and depth identification — Nick Tulshibagwale"
+  />
+
+  <title>Machine Learning for Acoustic Source Classification | Nick Tulshibagwale</title>
+
+  <link rel="stylesheet" href="style.css" />
+</head>
+
+<body>
+  <main>
+
+    <nav class="nav">
+      <a href="index.html">About</a>
+      <a href="projects.html">Projects</a>
+    </nav>
+
+    <h1>Machine Learning for Acoustic Source Classification</h1>
+
+    <section class="project">
+      <h2>Identifying Acoustic Emission Depth in Plate-Like Structures</h2>
+
+      <p>
+        Acoustic emission (AE) is widely used to detect transient events such as cracking during
+        mechanical loading. A major challenge in plate-like structures is determining the depth of
+        an acoustic source through the thickness of the plate. Sources located symmetrically about
+        the plate midplane can produce very similar signals, which makes unique depth identification
+        difficult using conventional acoustic-emission parameters.
+      </p>
+
+      <p>
+        In this work, I investigated whether machine learning and higher-dimensional representations
+        of acoustic waveforms could be used to distinguish acoustic sources occurring at different
+        depths in a plate-like structure.
+      </p>
+    </section>
+
+    <section class="project">
+      <h2>Experimental Approach</h2>
+
+      <p>
+        Two benchmark datasets were generated using pencil-lead breaks performed on the top, side,
+        and bottom surfaces of an aluminum plate. Each dataset contained 1,680 acoustic waveforms.
+        The datasets were designed to separately examine the effects of source-to-sensor distance
+        and sensor coupling, two important sources of variability in practical acoustic-emission
+        measurements.
+      </p>
+
+      <p>
+        Multiple signal representations were evaluated, ranging from conventional low-dimensional
+        AE features to higher-dimensional descriptions of waveform frequency content. Statistical
+        and machine-learning classifiers were then systematically compared to determine which
+        feature representations contained enough information to distinguish source depth.
+      </p>
+    </section>
+
+    <section class="project">
+      <h2>Key Results</h2>
+
+      <p>
+        Models trained on traditional low-dimensional AE features, including quantities such as
+        peak amplitude and peak frequency, performed poorly when distinguishing pencil-lead breaks
+        on the top and bottom surfaces of the plate.
+      </p>
+
+      <p>
+        In contrast, features based on the distribution of energy in the frequency spectrum
+        contained substantially more information about source depth. Models using these spectral
+        features achieved approximately 90% classification accuracy and successfully extrapolated
+        to source-to-sensor distances 25.4 mm beyond the locations represented in the training data.
+      </p>
+    </section>
+
+    <section class="project">
+      <h2>Why It Matters</h2>
+
+      <p>
+        Identifying source depth is important for acoustic-emission-based structural health
+        monitoring and for studying damage evolution in layered materials and composites. These
+        results show that information about source depth can be embedded in the measured waveform
+        even when it is not captured effectively by conventional AE parameters.
+      </p>
+
+      <p>
+        The work also suggests a hybrid strategy in which data-driven classification is used as a
+        preprocessing step for physics-based acoustic source inversion. A classifier could first
+        identify a likely region of the structure in which an event occurred, reducing the number
+        of possible solutions considered by a subsequent localization or inversion method.
+      </p>
+    </section>
+
+    <section class="project">
+      <h2>Publication</h2>
+
+      <p>
+        <strong>
+          N. Tulshibagwale, A. S. Almansour, C. E. Smith, J. D. Kiser, M. J. Presby,
+          K. Sevener, A. Hilmas, C. Przybyla, and S. Daly
+        </strong>
+      </p>
+
+      <p>
+        “Identifying Acoustic Emission Depth in Plate-Like Structures.”<br />
+        <em>Integrating Materials and Manufacturing Innovation</em>, 2026.
+      </p>
+
+      <p>
+        <a
+          href="https://link.springer.com/article/10.1007/s40192-026-00470-5"
+          target="_blank"
+          rel="noopener noreferrer"
+        >
+          View Publication
+        </a>
+        |
+        <a
+          href="https://github.com/ntulshibagwale/plate-depth-classification"
+          target="_blank"
+          rel="noopener noreferrer"
+        >
+          Code and Dataset
+        </a>
+      </p>
+
+      <p>
+        <a href="projects.html">← Back to Projects</a>
+      </p>
+    </section>
+
+  </main>
+</body>
+
+</html>
