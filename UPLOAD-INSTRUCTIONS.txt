@@ -1,0 +1,20 @@
+PORTFOLIO UPDATE
+
+Upload ALL of these files to the same root directory of your GitHub Pages repository:
+
+- projects.html
+- acoustic-ml.html
+- ultrasonic-daq.html
+- ae-pipeline.html
+- ultrasonic-system-setup.png
+- labview-frequency-pulse.png
+- labview-acquisition.png
+
+Keep your existing:
+- style.css
+- profile.jpg
+- any other site assets
+
+IMPORTANT FOR THE LABVIEW IMAGES:
+The three PNG files must be uploaded to the same directory as ultrasonic-daq.html.
+If only the HTML file is uploaded, the image placeholders will not load.
